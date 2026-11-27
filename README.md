@@ -2,6 +2,11 @@
 
 Aplicação de revisão da Lista 2 da disciplina Frontend Frameworks. O projeto consulta a PotterAPI e apresenta os livros de Harry Potter.
 
+## Aluno
+
+- Rodrigo Nunes Peixoto Ramos
+- Matrícula: 01777171
+
 ## Funcionalidades
 
 - A consulta só é realizada após o clique no botão **Buscar Livros**.
